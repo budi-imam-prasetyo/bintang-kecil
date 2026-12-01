@@ -1,14 +1,14 @@
 # ⭐ My Starred Repositories
 
-> 148 repositories starred on GitHub. Categorized by domain.
+> 149 repositories starred on GitHub. Categorized by domain.
 
 | # | Category | Repos |
 |---|----------|-------|
-| 1 | [🤖 AI Agents & Coding Assistants](#-ai-agents--coding-assistants) | 22 |
+| 1 | [🤖 AI Agents & Coding Assistants](#-ai-agents--coding-assistants) | 24 |
 | 2 | [🧠 AI/ML](#-aiml) | 2 |
 | 3 | [🎨 UI/UX & Design](#-uiux--design) | 7 |
 | 4 | [📱 Mobile Apps](#-mobile-apps) | 13 |
-| 5 | [💻 Terminal & CLI](#-terminal--cli) | 13 |
+| 5 | [💻 Terminal & CLI](#-terminal--cli) | 12 |
 | 6 | [🖥️ Desktop Apps](#-desktop-apps) | 8 |
 | 7 | [🎬 Media](#-media) | 4 |
 | 8 | [🌐 Web Frameworks & Backend](#-web-frameworks--backend) | 5 |
@@ -25,81 +25,82 @@
 
 | Repository | ⭐ | Language | Description |
 |---|---:|---|---|
-| [morluto/rea](https://github.com/morluto/rea) | 483,623 | TypeScript | Reverse engineer anything with agents, from app behavior down to native binaries |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 267,053 | Python | The agent that grows with you |
-| [anomalyco/opencode](https://github.com/anomalyco/opencode) | 230,053 | TypeScript | The open source coding agent. |
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 156,015 | Python | An AI skill that provides design intelligence for building professional UI/UX ac |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 155,069 | Python | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryab |
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 121,412 | JavaScript | Production-grade engineering skills for AI coding agents. |
-| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 115,963 | Python | Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddi |
-| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 91,215 | TypeScript | Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), |
-| [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) | 61,961 | Python | Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home. |
-| [herdrdev/herdr](https://github.com/herdrdev/herdr) | 53,566 | Rust | the runtime your coding agents live on |
-| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 40,183 | TypeScript | ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. |
-| [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | 37,249 | TypeScript | Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and |
-| [decolua/9router](https://github.com/decolua/9router) | 33,003 | JavaScript | Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, An |
-| [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory) | 30,679 | TypeScript | #1 Persistent memory for AI coding agents based on real-world benchmarks |
-| [sipeed/picoclaw](https://github.com/sipeed/picoclaw) | 30,182 | Go | Tiny, Fast, and Deployable anywhere — automate the mundane, unleash your creativ |
-| [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | 22,958 | Rust | A self-improving RLM agent for coding workflows and long-running autonomous task |
-| [browseros-ai/BrowserOS](https://github.com/browseros-ai/BrowserOS) | 14,539 | Rust | 🌐 The browser built for your agents! |
-| [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff) | 14,371 | TypeScript | The free coding agent |
-| [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) | 10,438 | Python | Rules for an AI coding agent to filter out generic AI-generated UI designs, text |
+| [morluto/rea](https://github.com/morluto/rea) | 485,548 | TypeScript | Reverse engineer anything with agents, from app behavior down to native binaries |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 267,424 | Python | The agent that grows with you |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | 230,389 | TypeScript | The open source coding agent. |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 156,737 | Python | An AI skill that provides design intelligence for building professional UI/UX ac |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 155,692 | Python | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryab |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 121,754 | JavaScript | Production-grade engineering skills for AI coding agents. |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 116,364 | Python | Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddi |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 91,572 | TypeScript | Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), |
+| [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) | 62,325 | Python | Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home. |
+| [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 55,489 | Shell | Teach your agent to use Obsidian and open formats including Markdown, Bases, JSO |
+| [herdrdev/herdr](https://github.com/herdrdev/herdr) | 53,777 | Rust | the runtime your coding agents live on |
+| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 40,277 | TypeScript | ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. |
+| [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | 37,273 | TypeScript | Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and |
+| [decolua/9router](https://github.com/decolua/9router) | 33,048 | JavaScript | Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, An |
+| [atuinsh/atuin](https://github.com/atuinsh/atuin) | 32,765 | Rust | ✨ Shell history and AI agent sessions, searchable, resumable and synced across m |
+| [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory) | 30,711 | TypeScript | #1 Persistent memory for AI coding agents based on real-world benchmarks |
+| [sipeed/picoclaw](https://github.com/sipeed/picoclaw) | 30,181 | Go | Tiny, Fast, and Deployable anywhere — automate the mundane, unleash your creativ |
+| [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | 22,970 | Rust | A self-improving RLM agent for coding workflows and long-running autonomous task |
+| [browseros-ai/BrowserOS](https://github.com/browseros-ai/BrowserOS) | 14,548 | Rust | 🌐 The browser built for your agents! |
+| [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff) | 14,399 | TypeScript | The free coding agent |
+| [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) | 10,567 | Python | Rules for an AI coding agent to filter out generic AI-generated UI designs, text |
 | [peters/horizon](https://github.com/peters/horizon) | 726 | Rust | GPU-accelerated terminal board that puts all your sessions on an infinite canvas |
-| [gnoviawan/troupe](https://github.com/gnoviawan/troupe) | 371 | TypeScript | Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more |
+| [gnoviawan/troupe](https://github.com/gnoviawan/troupe) | 385 | TypeScript | Troupe any Agents in one UI for Claude, ChatGPT, Antigravity and 30+ more |
 | [codecoradev/uteke](https://github.com/codecoradev/uteke) | 294 | Rust | Long-term memory for AI agents (MCP). One Rust binary, offline, 98.2% recall@5 o |
 
 ## 🧠 AI/ML
 
 | Repository | ⭐ | Language | Description |
 |---|---:|---|---|
-| [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | 99,026 | Python | real time face swap and one-click video deepfake with only a single image |
-| [dyad-sh/dyad](https://github.com/dyad-sh/dyad) | 22,487 | TypeScript | Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt |
+| [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | 99,058 | Python | real time face swap and one-click video deepfake with only a single image |
+| [dyad-sh/dyad](https://github.com/dyad-sh/dyad) | 22,497 | TypeScript | Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt |
 
 ## 🎨 UI/UX & Design
 
 | Repository | ⭐ | Language | Description |
 |---|---:|---|---|
-| [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) | 67,501 | JavaScript | God's Eye View: a spy satellite simulator in your browser, except the data is re |
-| [tldraw/tldraw](https://github.com/tldraw/tldraw) | 51,668 | TypeScript | Build infinite canvas apps in React with the tldraw SDK. World's best, top-most  |
-| [playcanvas/supersplat](https://github.com/playcanvas/supersplat) | 10,749 | TypeScript | 3D Gaussian Splat Editor |
-| [dembrandt/dembrandt](https://github.com/dembrandt/dembrandt) | 4,111 | TypeScript | Extract any website’s design system into tokens in seconds: logo, colors, typogr |
-| [glincker/thesvg](https://github.com/glincker/thesvg) | 3,068 | TypeScript | The open SVG brand library: 7,600+ brand logos and cloud icons (AWS, Azure, GCP) |
-| [openflowkit/openflowkit](https://github.com/openflowkit/openflowkit) | 1,026 | TypeScript | Free, open-source diagram canvas. Draw it, write it as code (Mermaid, D2, Struct |
-| [romainsimon/uisfx](https://github.com/romainsimon/uisfx) | 968 | Vue | UI Sound Effects for your interfaces |
+| [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) | 67,694 | JavaScript | God's Eye View: a spy satellite simulator in your browser, except the data is re |
+| [tldraw/tldraw](https://github.com/tldraw/tldraw) | 51,687 | TypeScript | Build infinite canvas apps in React with the tldraw SDK. World's best, top-most  |
+| [playcanvas/supersplat](https://github.com/playcanvas/supersplat) | 10,755 | TypeScript | 3D Gaussian Splat Editor |
+| [dembrandt/dembrandt](https://github.com/dembrandt/dembrandt) | 4,112 | TypeScript | Extract any website’s design system into tokens in seconds: logo, colors, typogr |
+| [glincker/thesvg](https://github.com/glincker/thesvg) | 3,079 | TypeScript | The open SVG brand library: 7,600+ brand logos and cloud icons (AWS, Azure, GCP) |
+| [openflowkit/openflowkit](https://github.com/openflowkit/openflowkit) | 1,028 | TypeScript | Free, open-source diagram canvas. Draw it, write it as code (Mermaid, D2, Struct |
+| [romainsimon/uisfx](https://github.com/romainsimon/uisfx) | 970 | Vue | UI Sound Effects for your interfaces |
 
 ## 📱 Mobile Apps
 
 | Repository | ⭐ | Language | Description |
 |---|---:|---|---|
-| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 11,657 | Rust | Rewrite your app in Rust, piece by piece, checked against the original at every  |
-| [rukamori/ArchiveTune](https://github.com/rukamori/ArchiveTune) | 8,994 | Kotlin | 🌸 The Cutest Music Player With Support Local File and Youtube Music for Android! |
-| [komikku-app/komikku](https://github.com/komikku-app/komikku) | 5,088 | Kotlin | Free and open source manga reader for Android |
-| [pass-with-high-score/blockads-android](https://github.com/pass-with-high-score/blockads-android) | 2,889 | Kotlin | Block ads system-wide on Android using local VPN-based DNS filtering. No root ne |
-| [parallelcc/MiCTS](https://github.com/parallelcc/MiCTS) | 1,717 | Kotlin | Trigger Circle to Search on any Android 9–16 device |
-| [MaheshTechnicals/Sealplus](https://github.com/MaheshTechnicals/Sealplus) | 1,689 | Kotlin | Seal Plus - Your go-to Android app for downloading videos & audio from YouTube,  |
-| [SimonSchubert/omalauncher](https://github.com/SimonSchubert/omalauncher) | 734 | Kotlin | Agentic Android launcher: build your own apps and widgets with AI agents, Omarch |
-| [Ivorisnoob/Koda](https://github.com/Ivorisnoob/Koda) | 369 | Kotlin | A Material 3 Expressive Music and Video app for Android with YT Music Support |
-| [sidhant947/Puzzle](https://github.com/sidhant947/Puzzle) | 290 | Dart | A suite of 300+ minimalist puzzle games built with Flutter. Leave a 🌟 to show yo |
-| [devwithzachary/LinuxOnAndroid](https://github.com/devwithzachary/LinuxOnAndroid) | 232 | Kotlin | The revival of the popular method of installing linux on android. |
-| [SibtainOcn/Hazel](https://github.com/SibtainOcn/Hazel) | 208 | Kotlin | Hazel 🍂✨ -> A modern clean interface android app to save videos, music, stories, |
+| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 12,368 | Rust | Rewrite your app in Rust, piece by piece, checked against the original at every  |
+| [rukamori/ArchiveTune](https://github.com/rukamori/ArchiveTune) | 9,038 | Kotlin | 🌸 The Cutest Music Player With Support Local File and Youtube Music for Android! |
+| [komikku-app/komikku](https://github.com/komikku-app/komikku) | 5,091 | Kotlin | Free and open source manga reader for Android |
+| [pass-with-high-score/blockads-android](https://github.com/pass-with-high-score/blockads-android) | 2,899 | Kotlin | Block ads system-wide on Android using local VPN-based DNS filtering. No root ne |
+| [parallelcc/MiCTS](https://github.com/parallelcc/MiCTS) | 1,721 | Kotlin | Trigger Circle to Search on any Android 9–16 device |
+| [MaheshTechnicals/Sealplus](https://github.com/MaheshTechnicals/Sealplus) | 1,692 | Kotlin | Seal Plus - Your go-to Android app for downloading videos & audio from YouTube,  |
+| [SimonSchubert/omalauncher](https://github.com/SimonSchubert/omalauncher) | 819 | Kotlin | Agentic Android launcher: build your own apps and widgets with AI agents, Omarch |
+| [Ivorisnoob/Koda](https://github.com/Ivorisnoob/Koda) | 372 | Kotlin | A Material 3 Expressive Music and Video app for Android with YT Music Support |
+| [sidhant947/Puzzle](https://github.com/sidhant947/Puzzle) | 291 | Dart | A suite of 300+ minimalist puzzle games built with Flutter. Leave a 🌟 to show yo |
+| [devwithzachary/LinuxOnAndroid](https://github.com/devwithzachary/LinuxOnAndroid) | 234 | Kotlin | The revival of the popular method of installing linux on android. |
+| [SibtainOcn/Hazel](https://github.com/SibtainOcn/Hazel) | 212 | Kotlin | Hazel 🍂✨ -> A modern clean interface android app to save videos, music, stories, |
 | [Alnyz/spotifry](https://github.com/Alnyz/spotifry) | 55 | Kotlin | A simple, clean and modern ad-free music player for Android, Linux and Windows |
-| [smartworldarafath/TeroVPN](https://github.com/smartworldarafath/TeroVPN) | 48 | Dart | 🛡️ Fast, secure, and private Android VPN powered by WireGuard MASQUE (HTTP/3) ov |
+| [smartworldarafath/TeroVPN](https://github.com/smartworldarafath/TeroVPN) | 49 | Dart | 🛡️ Fast, secure, and private Android VPN powered by WireGuard MASQUE (HTTP/3) ov |
 
 ## 💻 Terminal & CLI
 
 | Repository | ⭐ | Language | Description |
 |---|---:|---|---|
-| [zellij-org/zellij](https://github.com/zellij-org/zellij) | 36,353 | Rust | A terminal workspace with batteries included |
-| [nicolargo/glances](https://github.com/nicolargo/glances) | 34,022 | Python | Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS  |
-| [atuinsh/atuin](https://github.com/atuinsh/atuin) | 32,714 | Rust | ✨ Making your shell magical |
-| [charmbracelet/glow](https://github.com/charmbracelet/glow) | 28,253 | Go | Render markdown on the CLI, with pizzazz! 💅🏻 |
-| [audacity/audacity](https://github.com/audacity/audacity) | 19,236 | C++ | Audio Editor                                      |
-| [espanso/espanso](https://github.com/espanso/espanso) | 14,858 | Rust | A Privacy-first, Cross-platform Text Expander written in Rust |
-| [Canop/broot](https://github.com/Canop/broot) | 13,236 | Rust | A new way to see and navigate directory trees |
-| [voidcosmos/npkill](https://github.com/voidcosmos/npkill) | 9,756 | TypeScript | Easily find and remove old and heavy node_modules 📦, artifacts, caches and dev l |
-| [chmln/sd](https://github.com/chmln/sd) | 7,494 | Rust | Intuitive find & replace CLI (sed alternative) |
+| [zellij-org/zellij](https://github.com/zellij-org/zellij) | 36,389 | Rust | A terminal workspace with batteries included |
+| [nicolargo/glances](https://github.com/nicolargo/glances) | 34,032 | Python | Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS  |
+| [charmbracelet/glow](https://github.com/charmbracelet/glow) | 28,279 | Go | Render markdown on the CLI, with pizzazz! 💅🏻 |
+| [audacity/audacity](https://github.com/audacity/audacity) | 19,226 | C++ | Audio Editor                                      |
+| [espanso/espanso](https://github.com/espanso/espanso) | 14,863 | Rust | A Privacy-first, Cross-platform Text Expander written in Rust |
+| [Canop/broot](https://github.com/Canop/broot) | 13,245 | Rust | A new way to see and navigate directory trees |
+| [voidcosmos/npkill](https://github.com/voidcosmos/npkill) | 9,768 | TypeScript | Easily find and remove old and heavy node_modules 📦, artifacts, caches and dev l |
+| [chmln/sd](https://github.com/chmln/sd) | 7,501 | Rust | Intuitive find & replace CLI (sed alternative) |
 | [abhixdd/ghgrab](https://github.com/abhixdd/ghgrab) | 1,637 | Rust | A simple, pretty terminal tool that lets you browse and download files from GitH |
-| [michel-kraemer/zsh-patina](https://github.com/michel-kraemer/zsh-patina) | 578 | Rust | $ A blazingly fast Zsh syntax highlighter 🌈 |
+| [michel-kraemer/zsh-patina](https://github.com/michel-kraemer/zsh-patina) | 579 | Rust | $ A blazingly fast Zsh syntax highlighter 🌈 |
 | [jchultarsky/mirador](https://github.com/jchultarsky/mirador) | 329 | Rust | An opinionated personal dashboard for your terminal — world clocks, calendar and |
 | [UtsavMandal2022/zsh-sage](https://github.com/UtsavMandal2022/zsh-sage) | 110 | Shell | Intelligent zsh autosuggestions with multi-signal ranking and confidence-colored |
 
@@ -107,42 +108,42 @@
 
 | Repository | ⭐ | Language | Description |
 |---|---:|---|---|
-| [tw93/Pake](https://github.com/tw93/Pake) | 64,131 | Rust | Turn any website into a lightweight desktop app with one command, on macOS, Wind |
-| [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) | 37,685 | TypeScript | Create polished demo videos without editing skills. Mac/Windows/Linux |
-| [wailsapp/wails](https://github.com/wailsapp/wails) | 37,226 | Go | Create beautiful applications using Go |
-| [t8y2/dbx](https://github.com/t8y2/dbx) | 31,875 | Rust | 25 MB lightweight cross-platform database client for 100+ databases, including M |
-| [CapSoftware/Cap](https://github.com/CapSoftware/Cap) | 25,788 | Rust | Open source Loom alternative. Beautiful, shareable screen recordings. |
-| [blackboardsh/electrobun](https://github.com/blackboardsh/electrobun) | 13,122 | Zig | Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Ru |
-| [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) | 10,646 | TypeScript | The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and  |
-| [AdventDevInc/kudu](https://github.com/AdventDevInc/kudu) | 4,571 | TypeScript | Free Windows, Mac and Linux cleaner, scanner, and more. |
+| [tw93/Pake](https://github.com/tw93/Pake) | 64,149 | Rust | Turn any website into a lightweight desktop app with one command, on macOS, Wind |
+| [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) | 37,776 | TypeScript | Create polished demo videos without editing skills. Mac/Windows/Linux |
+| [wailsapp/wails](https://github.com/wailsapp/wails) | 37,240 | Go | Create beautiful applications using Go |
+| [t8y2/dbx](https://github.com/t8y2/dbx) | 32,069 | Rust | lightweight cross-platform database client for 100+ databases, including MySQL,  |
+| [CapSoftware/Cap](https://github.com/CapSoftware/Cap) | 25,842 | Rust | Open source Loom alternative. Beautiful, shareable screen recordings. |
+| [blackboardsh/electrobun](https://github.com/blackboardsh/electrobun) | 13,124 | Zig | Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Ru |
+| [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) | 11,100 | TypeScript | The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and  |
+| [AdventDevInc/kudu](https://github.com/AdventDevInc/kudu) | 4,582 | TypeScript | Free Windows, Mac and Linux cleaner, scanner, and more. |
 
 ## 🎬 Media
 
 | Repository | ⭐ | Language | Description |
 |---|---:|---|---|
-| [nexmoe/VidBee](https://github.com/nexmoe/VidBee) | 11,234 | TypeScript | Download video and audio from 1000+ sites, transcribe locally with speaker label |
-| [crmne/spotifast](https://github.com/crmne/spotifast) | 10,942 | Rust | Spotify, native and fast. One lightweight Rust app for your whole library, local |
-| [sonorahq/sonora](https://github.com/sonorahq/sonora) | 3,120 | Rust | A native, familiar music streaming client |
-| [mesamirh/MovieBox-Tui](https://github.com/mesamirh/MovieBox-Tui) | 2,938 | Rust | Terminal interface to find, download, and stream movies, TV shows, and live TV u |
+| [nexmoe/VidBee](https://github.com/nexmoe/VidBee) | 11,240 | TypeScript | Download video and audio from 1000+ sites, transcribe locally with speaker label |
+| [crmne/spotifast](https://github.com/crmne/spotifast) | 11,013 | Rust | Spotify, native and fast. One lightweight Rust app for your whole library, local |
+| [sonorahq/sonora](https://github.com/sonorahq/sonora) | 3,146 | Rust | A native, familiar music streaming client |
+| [mesamirh/MovieBox-Tui](https://github.com/mesamirh/MovieBox-Tui) | 2,953 | Rust | Terminal interface to find, download, and stream movies, TV shows, and live TV u |
 
 ## 🌐 Web Frameworks & Backend
 
 | Repository | ⭐ | Language | Description |
 |---|---:|---|---|
-| [oven-sh/bun](https://github.com/oven-sh/bun) | 97,079 | Rust | Incredibly fast JavaScript runtime, bundler, test runner, and package manager –  |
-| [pocketbase/pocketbase](https://github.com/pocketbase/pocketbase) | 61,600 | Go | Open Source realtime backend in 1 file |
-| [voyager-crew/voyager](https://github.com/voyager-crew/voyager) | 20,776 | TypeScript | Enhancement suite for Gemini, AI Studio, Claude, ChatGPT & DeepSeek — plus a pro |
-| [elysiajs/elysia](https://github.com/elysiajs/elysia) | 19,430 | TypeScript | Ergonomic Framework for Humans |
+| [oven-sh/bun](https://github.com/oven-sh/bun) | 97,129 | Rust | Incredibly fast JavaScript runtime, bundler, test runner, and package manager –  |
+| [pocketbase/pocketbase](https://github.com/pocketbase/pocketbase) | 61,611 | Go | Open Source realtime backend in 1 file |
+| [voyager-crew/voyager](https://github.com/voyager-crew/voyager) | 20,782 | TypeScript | Enhancement suite for Gemini, AI Studio, Claude, ChatGPT & DeepSeek — plus a pro |
+| [elysiajs/elysia](https://github.com/elysiajs/elysia) | 19,443 | TypeScript | Ergonomic Framework for Humans |
 | [laramint/laravel-brain](https://github.com/laramint/laravel-brain) | 940 | PHP | Visualize your Laravel request lifecycle as an interactive graph |
 
 ## 🔒 Self-Hosted & Privacy
 
 | Repository | ⭐ | Language | Description |
 |---|---:|---|---|
-| [ActivityWatch/activitywatch](https://github.com/ActivityWatch/activitywatch) | 19,893 | Python | The best free and open-source automated time tracker. Cross-platform, extensible |
-| [caamer20/Telegram-Drive](https://github.com/caamer20/Telegram-Drive) | 5,871 | Rust | Turn your Telegram account into an unlimited, secure cloud storage drive. An Ope |
-| [zenhosta/9drive](https://github.com/zenhosta/9drive) | 3,134 | TypeScript | 9Drive is a storage gateway web app for connecting multiple Google Drive account |
-| [shaongitbd/doory](https://github.com/shaongitbd/doory) | 2,979 | TypeScript | Open source canva alternative |
+| [ActivityWatch/activitywatch](https://github.com/ActivityWatch/activitywatch) | 19,913 | Python | The best free and open-source automated time tracker. Cross-platform, extensible |
+| [caamer20/Telegram-Drive](https://github.com/caamer20/Telegram-Drive) | 5,881 | Rust | Turn your Telegram account into an unlimited, secure cloud storage drive. An Ope |
+| [zenhosta/9drive](https://github.com/zenhosta/9drive) | 3,162 | TypeScript | 9Drive is a storage gateway web app for connecting multiple Google Drive account |
+| [shaongitbd/doory](https://github.com/shaongitbd/doory) | 3,042 | TypeScript | Open source canva alternative |
 | [dimartarmizi/OmniCloud](https://github.com/dimartarmizi/OmniCloud) | 677 | JavaScript | OmniCloud is a full-stack cloud drive aggregation platform that presents multipl |
 | [ethicnology/furtive](https://github.com/ethicnology/furtive) | 34 | Dart | Privacy first GPS tracker. No accounts. No google services. |
 
@@ -150,34 +151,34 @@
 
 | Repository | ⭐ | Language | Description |
 |---|---:|---|---|
-| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 196,776 | Go | A curated list of awesome Go frameworks, libraries and software |
-| [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | 144,463 | HTML | A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo |
-| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 129,832 |  | A collection of DESIGN.md files analysis by popular brand design systems. Drop o |
-| [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | 92,540 | Jupyter Notebook | 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all |
-| [Crosstalk-Solutions/project-nomad](https://github.com/Crosstalk-Solutions/project-nomad) | 44,656 | TypeScript | Project NOMAD is an offline-first knowledge and education server. Wikipedia, tho |
-| [ziadoz/awesome-php](https://github.com/ziadoz/awesome-php) | 32,818 |  | A curated list of amazingly awesome PHP libraries, resources and shiny things. |
-| [luong-komorebi/Awesome-Linux-Software](https://github.com/luong-komorebi/Awesome-Linux-Software) | 25,673 | HTML | 🐧 A list of awesome Linux softwares  |
-| [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | 23,682 |  | LIST OF ALL MY JAILBREAKS |
-| [rothgar/awesome-tuis](https://github.com/rothgar/awesome-tuis) | 21,168 |  | List of projects that provide terminal user interfaces |
-| [offa/android-foss](https://github.com/offa/android-foss) | 11,817 | Python | A list of Free and Open Source Software (FOSS) for Android – saving Freedom and  |
-| [BraveOPotato/NoSignups](https://github.com/BraveOPotato/NoSignups) | 4,639 | TypeScript | A list of tools that are open-source, in-browser, and require no-signups! |
+| [avelino/awesome-go](https://github.com/avelino/awesome-go) | 196,998 | Go | A curated list of awesome Go frameworks, libraries and software |
+| [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) | 144,568 | HTML | A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 130,163 |  | A collection of DESIGN.md files analysis by popular brand design systems. Drop o |
+| [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | 92,565 | Jupyter Notebook | 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all |
+| [Crosstalk-Solutions/project-nomad](https://github.com/Crosstalk-Solutions/project-nomad) | 44,777 | TypeScript | Project NOMAD is an offline-first knowledge and education server. Wikipedia, tho |
+| [ziadoz/awesome-php](https://github.com/ziadoz/awesome-php) | 32,820 |  | A curated list of amazingly awesome PHP libraries, resources and shiny things. |
+| [luong-komorebi/Awesome-Linux-Software](https://github.com/luong-komorebi/Awesome-Linux-Software) | 25,674 | HTML | 🐧 A list of awesome Linux softwares  |
+| [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | 24,176 |  | LIST OF ALL MY JAILBREAKS |
+| [rothgar/awesome-tuis](https://github.com/rothgar/awesome-tuis) | 21,177 |  | List of projects that provide terminal user interfaces |
+| [offa/android-foss](https://github.com/offa/android-foss) | 11,832 | Python | A list of Free and Open Source Software (FOSS) for Android – saving Freedom and  |
+| [BraveOPotato/NoSignups](https://github.com/BraveOPotato/NoSignups) | 4,643 | TypeScript | A list of tools that are open-source, in-browser, and require no-signups! |
 
 ## 🛡️ Security
 
 | Repository | ⭐ | Language | Description |
 |---|---:|---|---|
-| [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 45,463 | PowerShell | Reverse Engineering / Authorized Penetration Testing / Security Research Skill R |
-| [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | 33,444 | Go | Nuclei is a fast, customizable vulnerability scanner powered by the global secur |
-| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 28,876 | Python | A Claude Code skill bundle for bug hunting and external red-team work - 85 skill |
-| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 25,955 | Go | Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted |
-| [MobSF/Mobile-Security-Framework-MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) | 22,388 | Python | Mobile Security Framework (MobSF) is an automated, all-in-one mobile application |
-| [ffuf/ffuf](https://github.com/ffuf/ffuf) | 17,133 | Go | Fast web fuzzer written in Go |
-| [maurosoria/dirsearch](https://github.com/maurosoria/dirsearch) | 15,132 | Python | Web path scanner |
-| [qybaihe/bla](https://github.com/qybaihe/bla) | 7,287 | TypeScript | 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & C |
-| [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) | 5,408 | Go | Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing fram |
-| [caido/caido](https://github.com/caido/caido) | 2,759 | Shell | 🚀 Caido releases, wiki and roadmap |
-| [akr3ch/BugBountyBooks](https://github.com/akr3ch/BugBountyBooks) | 2,080 |  | A collection of PDF/books about the modern web application security and bug boun |
-| [Zyrexnn/Cybermes](https://github.com/Zyrexnn/Cybermes) | 1,079 | Python | Autonomous Offensive Security, Bug Bounty & Red Teaming Agent Framework powered  |
+| [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 45,548 | PowerShell | Reverse Engineering / Authorized Penetration Testing / Security Research Skill R |
+| [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | 33,479 | Go | Nuclei is a fast, customizable vulnerability scanner powered by the global secur |
+| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 30,975 | Python | A Claude Code skill bundle for bug hunting and external red-team work - 85 skill |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 27,730 | Go | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, ev |
+| [MobSF/Mobile-Security-Framework-MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) | 22,400 | Python | Mobile Security Framework (MobSF) is an automated, all-in-one mobile application |
+| [ffuf/ffuf](https://github.com/ffuf/ffuf) | 17,144 | Go | Fast web fuzzer written in Go |
+| [maurosoria/dirsearch](https://github.com/maurosoria/dirsearch) | 15,136 | Python | Web path scanner |
+| [qybaihe/bla](https://github.com/qybaihe/bla) | 7,405 | TypeScript | 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & C |
+| [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) | 5,504 | Go | Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing fram |
+| [caido/caido](https://github.com/caido/caido) | 2,761 | Shell | 🚀 Caido releases, wiki and roadmap |
+| [akr3ch/BugBountyBooks](https://github.com/akr3ch/BugBountyBooks) | 2,081 |  | A collection of PDF/books about the modern web application security and bug boun |
+| [Zyrexnn/Cybermes](https://github.com/Zyrexnn/Cybermes) | 1,080 | Python | Autonomous Offensive Security, Bug Bounty & Red Teaming Agent Framework powered  |
 | [RevoltSecurities/Subdominator](https://github.com/RevoltSecurities/Subdominator) | 815 | Python | SubDominator helps you discover subdomains associated with a target domain effic |
 | [ZephrFish/BugBountyTemplates](https://github.com/ZephrFish/BugBountyTemplates) | 523 |  | A collection of templates for bug bounty reporting |
 
@@ -185,17 +186,17 @@
 
 | Repository | ⭐ | Language | Description |
 |---|---:|---|---|
-| [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | 107,115 | Python | 🕷️ The BEST Web Scraping framework that handles everything from a single request |
-| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 91,334 | TypeScript | Real-time global intelligence dashboard. AI-powered news aggregation, geopolitic |
-| [ScrapeGraphAI/Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai) | 33,006 | Python | Python scraper based on AI |
-| [firecrawl/anydoc](https://github.com/firecrawl/anydoc) | 23,769 | Rust | Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to clean  |
-| [projectdiscovery/katana](https://github.com/projectdiscovery/katana) | 17,913 | Go | A next-generation crawling and spidering framework. |
-| [projectdiscovery/subfinder](https://github.com/projectdiscovery/subfinder) | 14,898 | Go | Fast passive subdomain enumeration tool. |
-| [daijro/camoufox](https://github.com/daijro/camoufox) | 13,980 | C | 🦊 Anti-detect browser |
-| [xpf0000/FlyEnv](https://github.com/xpf0000/FlyEnv) | 3,396 | TypeScript | Native local development environment for Windows, macOS & Linux. A modern altern |
-| [lerd-env/lerd](https://github.com/lerd-env/lerd) | 1,572 | Go | Open-source local PHP development environment for Linux, macOS and Windows (WSL2 |
-| [flock-php/flock](https://github.com/flock-php/flock) | 665 | Go | Free, open-source local development environment for PHP and Laravel on macOS, Wi |
-| [Env-Kit/envkit-releases](https://github.com/Env-Kit/envkit-releases) | 655 | Python | EnvKit 1.0: free local development environment for Windows, macOS and Linux. ngi |
+| [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | 107,407 | Python | 🕷️ The BEST Web Scraping framework that handles everything from a single request |
+| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 91,390 | TypeScript | Open-source real-time global intelligence dashboard, REST API, and MCP server —  |
+| [ScrapeGraphAI/Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai) | 33,018 | Python | Python scraper based on AI |
+| [firecrawl/anydoc](https://github.com/firecrawl/anydoc) | 23,790 | Rust | Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to clean  |
+| [projectdiscovery/katana](https://github.com/projectdiscovery/katana) | 17,919 | Go | A next-generation crawling and spidering framework. |
+| [projectdiscovery/subfinder](https://github.com/projectdiscovery/subfinder) | 14,903 | Go | Fast passive subdomain enumeration tool. |
+| [daijro/camoufox](https://github.com/daijro/camoufox) | 14,054 | C | 🦊 Anti-detect browser |
+| [xpf0000/FlyEnv](https://github.com/xpf0000/FlyEnv) | 3,395 | TypeScript | Native local development environment for Windows, macOS & Linux. A modern altern |
+| [lerd-env/lerd](https://github.com/lerd-env/lerd) | 1,581 | Go | Open-source local PHP development environment for Linux, macOS and Windows (WSL2 |
+| [flock-php/flock](https://github.com/flock-php/flock) | 674 | Go | Free, open-source local development environment for PHP and Laravel on macOS, Wi |
+| [Env-Kit/envkit-releases](https://github.com/Env-Kit/envkit-releases) | 658 | Python | EnvKit 1.0: free local development environment for Windows, macOS and Linux. ngi |
 | [jow4h/URBoard](https://github.com/jow4h/URBoard) | 25 | TypeScript | — |
 | [itzluthfi/edu-pass-generator](https://github.com/itzluthfi/edu-pass-generator) | 2 | Svelte | Open Academic Intelligence Suite, Multi-Entity Data Explorer, and Dynamic Academ |
 
@@ -203,9 +204,9 @@
 
 | Repository | ⭐ | Language | Description |
 |---|---:|---|---|
-| [louis-e/arnis](https://github.com/louis-e/arnis) | 18,899 | Rust | Generate any location from the real world in Minecraft with a high level of deta |
-| [EVV1E/waylandcraft](https://github.com/EVV1E/waylandcraft) | 3,008 | Java | Wayland Compositor in Minecraft |
-| [levy-street/world-of-claudecraft](https://github.com/levy-street/world-of-claudecraft) | 2,357 | TypeScript | — |
+| [louis-e/arnis](https://github.com/louis-e/arnis) | 18,947 | Rust | Generate any location from the real world in Minecraft with a high level of deta |
+| [EVV1E/waylandcraft](https://github.com/EVV1E/waylandcraft) | 3,010 | Java | Wayland Compositor in Minecraft |
+| [levy-street/world-of-claudecraft](https://github.com/levy-street/world-of-claudecraft) | 2,359 | TypeScript | — |
 | [hasanharman/isomiddleearth](https://github.com/hasanharman/isomiddleearth) | 836 | TypeScript | An isometric world‑builder set in Tolkien’s Middle‑earth, where you create and s |
 | [devwithzachary/MineServe](https://github.com/devwithzachary/MineServe) | 17 | Kotlin | Run minecraft servers on android, linux, windows and macos! |
 | [Domaman202/horizon-crack](https://github.com/Domaman202/horizon-crack) | 7 | Rust | Minecraft: Java Edition 26.3 rewritten from scratch in Rust, checked against van |
@@ -214,24 +215,24 @@
 
 | Repository | ⭐ | Language | Description |
 |---|---:|---|---|
-| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 402,488 | Python | :books: Freely available programming books |
-| [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | 79,194 | TypeScript | Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, C |
-| [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 68,332 | Python | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything |
-| [storytold/craft-anything](https://github.com/storytold/craft-anything) | 45,844 | Rust | Craft Anything: understand how any software works, and craft your own. |
-| [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) | 36,060 | Python | Non-autoregressive System 1 decision engine. Typed choice, score and yes/no deci |
-| [storytold/pdfcraft](https://github.com/storytold/pdfcraft) | 22,104 | Rust | PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust |
-| [storytold/wordcraft](https://github.com/storytold/wordcraft) | 18,781 | Rust | WordCraft: an open-source, clean-room word processor in pure Rust |
-| [pinojs/pino](https://github.com/pinojs/pino) | 18,326 | JavaScript | 🌲 super fast, all natural json logger |
-| [libracoder/kiri](https://github.com/libracoder/kiri) | 14,399 | Rust | A small, fast container runtime for macOS, Windows and Linux with free Ngrok alt |
-| [AhmadHassan-BTed/Turnitout-Humanizer](https://github.com/AhmadHassan-BTed/Turnitout-Humanizer) | 12,758 | HTML | FREE FOREVER, NO LIMITS 100% Programmatic, Zero-AI Plagiarism Remover & Similari |
-| [storytold/gridcraft](https://github.com/storytold/gridcraft) | 7,911 | Rust | GridCraft: an open-source, clean-room spreadsheet in pure Rust. By ArtCraft. |
-| [storytold/figcraft](https://github.com/storytold/figcraft) | 5,547 | Rust | FigCraft: interface design and prototyping; an open-source, clean-room reimpleme |
-| [aicodeking/leanrea](https://github.com/aicodeking/leanrea) | 4,565 | Python | One 8 KB skill that replaces REA (Reverse Engineer Anything): plain CLI tools, n |
-| [aardappel/goose](https://github.com/aardappel/goose) | 3,961 | C++ | The Goose Programming Language |
+| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 402,833 | Python | :books: Freely available programming books |
+| [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | 79,325 | TypeScript | Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, C |
+| [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 69,169 | Python | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything |
+| [storytold/craft-anything](https://github.com/storytold/craft-anything) | 46,715 | Rust | Craft Anything: understand how any software works, and craft your own. |
+| [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) | 36,101 | Python | Non-autoregressive System 1 decision engine. Typed choice, score and yes/no deci |
+| [storytold/pdfcraft](https://github.com/storytold/pdfcraft) | 22,265 | Rust | PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust |
+| [storytold/wordcraft](https://github.com/storytold/wordcraft) | 18,836 | Rust | WordCraft: an open-source, clean-room word processor in pure Rust |
+| [pinojs/pino](https://github.com/pinojs/pino) | 18,328 | JavaScript | 🌲 super fast, all natural json logger |
+| [libracoder/kiri](https://github.com/libracoder/kiri) | 14,964 | Rust | A small, fast container runtime for macOS, Windows and Linux with free Ngrok alt |
+| [AhmadHassan-BTed/Turnitout-Humanizer](https://github.com/AhmadHassan-BTed/Turnitout-Humanizer) | 12,809 | HTML | FREE FOREVER, NO LIMITS 100% Programmatic, Zero-AI Plagiarism Remover & Similari |
+| [storytold/gridcraft](https://github.com/storytold/gridcraft) | 7,938 | Rust | GridCraft: an open-source, clean-room spreadsheet in pure Rust. By ArtCraft. |
+| [storytold/figcraft](https://github.com/storytold/figcraft) | 5,617 | Rust | FigCraft: interface design and prototyping; an open-source, clean-room reimpleme |
+| [aicodeking/leanrea](https://github.com/aicodeking/leanrea) | 5,173 | Python | One 8 KB skill that replaces REA (Reverse Engineer Anything): plain CLI tools, n |
+| [aardappel/goose](https://github.com/aardappel/goose) | 3,988 | C++ | The Goose Programming Language |
 | [px0-ai/px0](https://github.com/px0-ai/px0) | 1,988 | Go | px0 is a review workbench and speed-first IDE built for AI-generated code. It tu |
 | [imputnet/helium-linux](https://github.com/imputnet/helium-linux) | 1,134 | Shell | Helium Browser for Linux |
-| [tracedraw/tracedraw](https://github.com/tracedraw/tracedraw) | 889 | Rust | — |
-| [opencoredev/bg0](https://github.com/opencoredev/bg0) | 503 | TypeScript | Private, unlimited background removal that runs in your browser. |
+| [tracedraw/tracedraw](https://github.com/tracedraw/tracedraw) | 899 | Rust | — |
+| [opencoredev/bg0](https://github.com/opencoredev/bg0) | 506 | TypeScript | Private, unlimited background removal that runs in your browser. |
 | [lestercorderomurillo/macos-tahoe-liquid-kde](https://github.com/lestercorderomurillo/macos-tahoe-liquid-kde) | 342 | CSS | MacOS Tahoe Inspired Shell for KDE Plasma 6.7/6.8+ |
 | [komikku-app/komikku-preview](https://github.com/komikku-app/komikku-preview) | 260 |  | — |
 | [nannndev/ctass](https://github.com/nannndev/ctass) | 20 | JavaScript | — |
@@ -245,8 +246,8 @@
 
 | Metric | Value |
 |---|---|
-| Total starred | 148 |
+| Total starred | 149 |
 | Top language | TypeScript (33 repos) |
 | Runner-up | Rust (33), Python (22) |
-| Most starred | morluto/rea (483,623 ⭐) |
+| Most starred | morluto/rea (485,548 ⭐) |
 | Own repos starred | 0 |
